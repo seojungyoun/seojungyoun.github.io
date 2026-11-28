@@ -8,9 +8,9 @@
 
 /* AI 콘텐츠 포트폴리오 테마: 기존 포트폴리오 스타일 위에 색과 글씨체만 덮어씁니다. */
 body.content-theme {
-  --accent: #617326;
-  --accent-color: #617326;
-  --accent-dark: #4d5c1e;
+  --accent: #1f5fbf;
+  --accent-color: #1f5fbf;
+  --accent-dark: #174a96;
   --line: rgba(17, 17, 17, 0.1);
   background: #fbfbfb;
   background-image: none;
@@ -26,8 +26,8 @@ body.content-theme .header-contact:hover { background: var(--accent-dark); }
 /* ── 배경 오브: 천천히 움직이는 은은한 색 ── */
 .tv-orbs { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
 .tv-orbs span { position: absolute; border-radius: 50%; filter: blur(90px); opacity: 0.4; }
-.tv-orbs span:nth-child(1) { width: 46vw; height: 46vw; right: -10vw; top: -14vw; background: #dfe8c4; animation: tv-float-a 22s ease-in-out infinite alternate; }
-.tv-orbs span:nth-child(2) { width: 22vw; height: 22vw; right: 18vw; bottom: -8vw; background: #eef3dc; opacity: 0.45; animation: tv-float-a 30s ease-in-out infinite alternate-reverse; }
+.tv-orbs span:nth-child(1) { width: 46vw; height: 46vw; right: -10vw; top: -14vw; background: #cfe0fb; animation: tv-float-a 22s ease-in-out infinite alternate; }
+.tv-orbs span:nth-child(2) { width: 22vw; height: 22vw; right: 18vw; bottom: -8vw; background: #e4eefc; opacity: 0.45; animation: tv-float-a 30s ease-in-out infinite alternate-reverse; }
 @keyframes tv-float-a { to { transform: translate(-6vw, 8vh) scale(1.08); } }
 
 /* ── 히어로 ── */
@@ -81,17 +81,17 @@ body.content-theme .tv-bar { display: flex; align-items: flex-start; gap: 0.8rem
 body.content-theme .tv-bar::before { content: ""; flex: none; width: 4px; height: 0.9em; margin-top: 0.24em; border-radius: 2px; background: var(--accent); }
 
 /* ── 기존 글라스 요소의 색을 중립 톤과 포인트 색으로 ── */
-body.content-theme .feature-status { background: rgba(97, 115, 38, 0.07); color: var(--ink); }
+body.content-theme .feature-status { background: rgba(31, 95, 191, 0.07); color: var(--ink); }
 body.content-theme .tool-cloud span, body.content-theme .skill-cloud span, body.content-theme .tag-row span {
   background: rgba(255, 255, 255, 0.6); color: #333333; border: 1px solid rgba(17, 17, 17, 0.08);
 }
 body.content-theme .archive-tab-row { background: rgba(255, 255, 255, 0.6); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04); }
-body.content-theme .slider-tab.is-active, body.content-theme .archive-tab.is-active { background: var(--accent); color: #ffffff; box-shadow: 0 6px 18px rgba(97, 115, 38, 0.22); }
+body.content-theme .slider-tab.is-active, body.content-theme .archive-tab.is-active { background: var(--accent); color: #ffffff; box-shadow: 0 6px 18px rgba(31, 95, 191, 0.22); }
 body.content-theme .slider-tab-num { font-variant-numeric: tabular-nums; }
 body.content-theme .feature-slider-outer, body.content-theme .management-panel, body.content-theme .archive-card, body.content-theme .compact-list, body.content-theme .metric-card {
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 12px 40px rgba(20, 24, 16, 0.05);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 12px 40px rgba(16, 24, 40, 0.05);
 }
-body.content-theme .archive-card:hover { box-shadow: 0 18px 45px rgba(20, 24, 16, 0.08); }
+body.content-theme .archive-card:hover { box-shadow: 0 18px 45px rgba(16, 24, 40, 0.08); }
 body.content-theme .compact-list span, body.content-theme .panel-label { color: var(--ink); }
 body.content-theme .compact-list li::marker { color: var(--accent); }
 body.content-theme .metric-card strong { color: var(--ink); }
@@ -146,7 +146,7 @@ body.content-theme .type-letter { transition: transform 220ms ease-out, color 26
 
 /* ── 링크 버튼 색 (포인트 색) ── */
 body.content-theme .inline-link, body.content-theme .archive-img-btn, body.content-theme .yt-play-btn {
-  background: var(--accent); color: #ffffff; box-shadow: 0 6px 16px rgba(97, 115, 38, 0.2);
+  background: var(--accent); color: #ffffff; box-shadow: 0 6px 16px rgba(31, 95, 191, 0.2);
 }
 body.content-theme .inline-link:hover, body.content-theme .archive-img-btn:hover, body.content-theme .yt-play-btn:hover {
   background: var(--accent-dark); color: #ffffff;
@@ -173,7 +173,7 @@ body.content-theme .archive-card-label, body.content-theme .feature-label { text
 .tv-play {
   position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
   padding: 0.5rem 1.1rem; border-radius: 999px; background: var(--accent); color: #fff;
-  font-size: 0.8rem; font-weight: 700; box-shadow: 0 6px 16px rgba(97, 115, 38, 0.25);
+  font-size: 0.8rem; font-weight: 700; box-shadow: 0 6px 16px rgba(31, 95, 191, 0.25);
 }
 
 /* ── 워크플로우 도식: 작게 보여주고 클릭하면 크게 ── */
