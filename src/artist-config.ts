@@ -38,9 +38,9 @@ export const artistConfig: typeof siteConfig = {
     {
       ...siteConfig.highlightProjects[1],
       stack: siteConfig.highlightProjects[1].stack.filter((tool) => tool !== "After Effects"),
-      status: "보고서 내용을 분석해 전달 구조를 기획하고, 생성형 AI를 활용한 영상 제작부터 스크립트 작성·편집까지 수행했습니다.",
+      status: "팀 프로젝트로 진행하며 보고서 분석과 전달 구조 기획, 스크립트 작성, 생성형 AI 영상 제작과 편집을 맡았습니다.",
       role: ["ESG 보고서 핵심 내용 분석 및 메시지 구조화", "생성형 AI 기반 홍보 영상 콘셉트 기획 및 제작", "스크립트 작성 및 시각 자료 구성", "영상 편집"],
-      proof: ["KT 2025 ESG 보고서 기반 홍보 영상 완성", "정보성 콘텐츠를 시청 흐름에 맞게 재구성", "기획부터 영상 제작·편집까지 수행"],
+      proof: ["KT 2025 ESG 보고서 기반 홍보 영상 완성", "정보성 콘텐츠를 시청 흐름에 맞게 재구성", "팀 내에서 기획부터 영상 제작, 편집까지 참여"],
     },
     {
       id: "k-ai-2026",

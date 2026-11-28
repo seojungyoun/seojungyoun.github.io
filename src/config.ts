@@ -66,7 +66,7 @@ export const siteConfig = {
     eyebrow: "AI-Human Creative Collaboration",
     headline: "Bridging AI, Technology,\nand Creative Ideas.",
     summary:
-      "AI·개발·디자인을 직접 다루며 기획 감각을 쌓아왔습니다. 생성형 AI 영상 워크플로우 FILMFLOW는 논문 투고와 특허 출원을 완료했으며, KT 2025 ESG 보고서 홍보 영상과 언어 표현 소셜 아카이브 Phris까지 직접 기획하고 구현해왔습니다.",
+      "AI·개발·디자인을 직접 다루며 기획 감각을 쌓아왔습니다. 생성형 AI 영상 워크플로우 FILMFLOW는 논문 투고와 특허 출원을 완료했으며, KT 2025 ESG 보고서 홍보 영상을 팀으로 제작했고, 언어 표현 소셜 아카이브 Phris를 직접 기획하고 구현해왔습니다.",
     primaryCta: {
       label: "핵심 프로젝트 보기",
       href: "#featured-projects",
@@ -107,7 +107,7 @@ export const siteConfig = {
         "특허 출원 완료 · 출원번호 10-2026-0101551",
         "도1·도2 다이어그램으로 로직 레이어 시각화",
       ],
-      stack: ["LangChain", "LangGraph", "Stable Diffusion", "Veo3", "Python"],
+      stack: ["LangChain", "LangGraph", "Veo3", "Python"],
       video: "https://youtu.be/d4_xoC0egl4?si=HVRcyg-W-ricGCCU",
       diagrams: [
         "/media/flimflow-diagram-1.png",
@@ -121,11 +121,11 @@ export const siteConfig = {
     {
       id: "kt-esg-2025",
       title: "KT 2025 ESG 보고서",
-      subtitle: "KT디지털인재장학생 콘텐츠 · 생성형 AI 기반 ESG 홍보 영상",
+      subtitle: "KT 프리랜서 계약 · 팀 프로젝트 · 생성형 AI 기반 ESG 홍보 영상",
       summary:
         "KT 2025 ESG 보고서의 핵심 메시지를 시청자가 쉽고 빠르게 이해할 수 있도록, 생성형 AI를 활용해 영상 콘텐츠로 재구성한 프로젝트입니다.",
       status:
-        "보고서 내용을 분석해 전달 구조를 기획하고, 생성형 AI를 활용한 영상 제작부터 스크립트 작성·편집·후반 작업까지 전 과정을 수행했습니다.",
+        "팀 프로젝트로 진행하며 보고서 분석과 전달 구조 기획, 스크립트 작성, 생성형 AI 영상 제작, 편집과 후반 작업을 맡았습니다.",
       role: [
         "ESG 보고서 핵심 내용 분석 및 메시지 구조화",
         "생성형 AI 기반 홍보 영상 콘셉트 기획 및 제작",
@@ -135,7 +135,7 @@ export const siteConfig = {
       proof: [
         "KT 2025 ESG 보고서 기반 홍보 영상 완성",
         "정보성 콘텐츠를 시청 흐름에 맞게 재구성",
-        "기획부터 후반 작업까지 전 과정 수행",
+        "팀 내에서 기획부터 후반 작업까지 참여",
       ],
       stack: ["KT", "ESG", "Generative AI", "Premiere Pro", "After Effects"],
       video: "https://youtu.be/QAWND9Cv4kY?si=FpT3pksDKnzhM8YC",
@@ -332,9 +332,9 @@ export const siteConfig = {
         },
         {
           title: "KT 2025 ESG 보고서 홍보 영상 제작",
-          subtitle: "KT디지털인재장학생 · 생성형 AI 콘텐츠",
+          subtitle: "KT 프리랜서 계약 · 팀 프로젝트",
           description:
-            "KT 2025 ESG 보고서의 핵심 내용을 분석하고 생성형 AI를 활용해 홍보 영상으로 제작했습니다. 콘셉트 기획과 스크립트 작성부터 편집·후반 작업까지 전 과정을 담당했습니다.",
+            "KT 2025 ESG 보고서의 핵심 내용을 분석하고 생성형 AI를 활용해 홍보 영상으로 제작했습니다. 팀 프로젝트로 진행하며 콘셉트 기획, 스크립트 작성, 편집과 후반 작업을 맡았습니다.",
           link: "https://youtu.be/QAWND9Cv4kY?si=FpT3pksDKnzhM8YC",
           linkLabel: "영상 보기",
           tags: ["생성형 AI", "영상 기획", "편집", "KT", "ESG"],
