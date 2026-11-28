@@ -137,7 +137,7 @@ export const siteConfig = {
         "정보성 콘텐츠를 시청 흐름에 맞게 재구성",
         "팀 내에서 기획부터 후반 작업까지 참여",
       ],
-      stack: ["KT", "ESG", "Generative AI", "Premiere Pro", "After Effects"],
+      stack: ["KT", "ESG", "Generative AI", "Premiere Pro"],
       video: "https://youtu.be/QAWND9Cv4kY?si=FpT3pksDKnzhM8YC",
     },
     {
